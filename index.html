@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Aarohi - Personal Profile</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+<header id="'top-banner">
+    <p class="role-label">Btech First Year; Student Portfolio</p>
+    <h1>Aarohi</h1>
+    <p class="subtitle">Learning HTML and CSS.</p>
+</header>
+<nav class="navbar">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+<main class="container">
+    <section id="about " class="page-section">
+        <h2>About me </h2>
+        <div class="about-row">
+            <div class="about-text">
+        <p>
+            Hello! I am a first-year B.Tech student learning web development from scratch.I'm excited to explore more about hoe semantic HTML organizes a page and how CSS controls colors,fonts, and the box model.
+        </p>
+        </div>
+        <figure class="photo-box">
+            <img 
+            src="profile pic.jpg"
+            alt="Profile pic of Aarohi"
+            width="170"
+            height="150"
+            >
+            <figcaption>Profile pic</figcaption>
+        </figure>
+        </div>
+    </section>
+    <section id="skills" class="page-section">
+        <h2>My Skills</h2>
+        <ul class="skills-list">
+            <li>HTML</li>
+            <li>Basic CSS styling</li>
+            <li>Python</li>
+            <li>Using VS code</li>
+            <li>Git and GitHub basic</li>
+        </ul>
+    </section>
+    <section id="contact" class="page-section">
+        <h2>Contact Me</h2>
+        <form action="#" method="post" class="contact-form">
+            <label for="name">Your Name</label>
+            <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            minlength="2"
+            required
+            ><br>
+            <label for="email">Email</label>
+            <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+            ><br>
+
+            <label for="visit-date">Preferred Date</label>
+            <input
+            type="date"
+            id="visit-date"
+            name="visit-date"
+            required
+            ><br><br>
+            <button type="submit" class="btn-send">submit</button>
+        </form>
+    </section>
+    </section>
+</main>
+<footer class="site-footer">
+    <p>&copy; 2026 Aarohi &middot; B.Tech student</p>
+    <p class="footer-links">
+        <a href="#top-banner">Back to top</a>
+        &middot;
+        <a href="#contact">Contact</a>
+    </p>
+</footer>
+    </body>
+    </html>
